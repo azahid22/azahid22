@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Ali Zahid
 
-Senior Software Engineer with **11+ years of experience** building and operating
+Senior Software Engineer with **12+ years of experience** building and operating
 **production-grade backend systems** in **FinTech and payment platforms**.
 
 I have worked extensively on **payment authentication, transaction processing,
